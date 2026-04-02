@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Виктория Батьковна</title>
+    <link rel="stylesheet" href="main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo">
+            <a href="index.html" class="logo-link">
+                <img src="assets/img/logo.svg" alt="Виктория Батьковна" class="logo-img" onerror="this.src='https://via.placeholder.com/160x130?text=Logo'">
+                <p class="logo-subtitle">ведущая праздников</p>
+            </a>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="events.html">Мероприятия</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="delivery.html">Доставка</a></li>
+                <li><a href="contacts.html" class="active">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="page-header">
+        <div class="content">
+            <h1>Контакты</h1>
+            <p>Свяжитесь со мной любым удобным способом</p>
+        </div>
+    </div>
+
+    <section class="contact-info-section">
+        <div class="content">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-text">Телефон</div>
+                    <div class="contact-detail">
+                        <a href="tel:+79612079220" class="phone-link">+7 (961) 207-92-20</a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <div class="contact-text">Email</div>
+                    <div class="contact-detail">viktoria@event-host.ru</div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-text">Офис</div>
+                    <div class="contact-detail">ул. Тверская, 15, оф. 305</div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">⏰</div>
+                    <div class="contact-text">Часы работы</div>
+                    <div class="contact-detail">Ежедневно 10:00 - 22:00</div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-text">Мессенджеры</div>
+                    <div class="contact-detail">WhatsApp, Telegram, Viber</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-form-section">
+        <div class="content">
+            <div class="form-wrapper">
+                <h2>Напишите мне</h2>
+                <form action="answer.html" method="GET" id="contactForm">
+                    <div class="form-row">
+                        <input type="text" 
+                               name="name" 
+                               placeholder="Ваше имя *" 
+                               required 
+                               minlength="2" 
+                               pattern="[A-Za-zА-Яа-яЁё]{2,}"
+                               title="Имя должно содержать минимум 2 буквы">
+                    </div>
+                    <div class="form-row">
+                        <input type="tel" 
+                               name="tel" 
+                               placeholder="Телефон * (11 цифр)" 
+                               required 
+                               pattern="[0-9]{11}" 
+                               maxlength="11"
+                               title="Введите 11 цифр телефона">
+                    </div>
+                    <div class="form-row">
+                        <input type="email" name="email" placeholder="Email">
+                    </div>
+                    <div class="form-row">
+                        <textarea name="message" 
+                                  placeholder="Дата и формат мероприятия, пожелания" 
+                                  rows="5"></textarea>
+                    </div>
+                    
+                    <!-- Поле для загрузки файла -->
+                    <div class="form-row file-upload-wrapper">
+                        <p>📸 Есть фото примера?</p>
+                        <label for="downloadContact" class="file-upload-label">ЗАГРУЗИТЬ ФАЙЛ</label>
+                        <input type="file" 
+                               id="downloadContact" 
+                               name="download" 
+                               accept=".png, .jpg, .jpeg">
+                        <span class="file-name" id="contactFileName">Файл не выбран</span>
+                    </div>
+                    
+                    <!-- Чекбокс согласия -->
+                    <div class="form-row checkbox-wrapper">
+                        <input type="checkbox" 
+                               name="personal" 
+                               id="personalContact" 
+                               required>
+                        <label for="personalContact">
+                            Я СОГЛАСЕН НА ОБРАБОТКУ ПЕРСОНАЛЬНЫХ ДАННЫХ *
+                        </label>
+                    </div>
+                    
+                    <div class="form-row">
+                        <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                    </div>
+                </form>
+                <p class="form-agreement">* Поля обязательны для заполнения</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="map interactive-map">
+        <div class="content">
+            <h2 class="section-title">Как добраться до офиса</h2>
+            <div id="yandexMap" style="width:100%; height:500px;"></div>
+            <div class="map-info">
+                <p><strong>🚇 Метро:</strong> Пушкинская, Тверская, Чеховская (выход к Тверской улице)</p>
+                <p><strong>🚌 Автобусы:</strong> № 1, 12, 101 до остановки "Тверская улица"</p>
+                <p><strong>🚗 Такси:</strong> Координаты для навигатора: 55.7654, 37.6078</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="social-section">
+        <div class="content">
+            <h2 class="section-title">Я в социальных сетях</h2>
+            <div class="social-buttons">
+                <a href="http://instagram.com" target="_blank" class="social-button instagram">
+                    <span>📸 Instagram</span>
+                </a>
+                <a href="http://vk.com" target="_blank" class="social-button vk">
+                    <span>📱 VK</span>
+                </a>
+                <a href="http://youtube.com" target="_blank" class="social-button youtube">
+                    <span>🎬 YouTube</span>
+                </a>
+                <a href="http://whatsapp.com" target="_blank" class="social-button whatsapp">
+                    <span>💬 WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="content">
+        <div class="footer__main">
+            <div class="footer__info">
+                <h4>🎤 Виктория Батьковна</h4>
+                <p>Ведущая праздников и мероприятий</p>
+                <p>ИНН 1234567890</p>
+                <p>© 2025 Все права защищены</p>
+            </div>
+            <div class="footer__social">
+                <h4>Мы в социальных сетях</h4>
+                <div class="social-icons">
+                    <a href="https://vk.ru/crybabybeforedeath" target="_blank" class="social-icon">
+                        <img src="assets/img/icons/icon-5.png" alt="ВКонтакте" width="30" height="30">
+                    </a>
+                    <a href="https://www.instagram.com/ksanvhige?igsh=MTh3b3J1MHdiMnpnMQ%3D%3D&utm_source=qr" target="_blank" class="social-icon">
+                        <img src="assets/img/icons/icon-6.png" alt="Instagram" width="30" height="30">
+                    </a>
+                </div>
+            </div>
+            <div class="footer__menu">
+                <h4>Навигация</h4>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="events.html">Мероприятия</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="delivery.html">Доставка</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <div class="footer__add">
+            <p>Полезные ресурсы: 
+                <a href="https://pixabay.com/ru/" target="_blank">pixabay.com</a> | 
+                <a href="https://master-chocolate.ru/" target="_blank">master-chocolate.ru</a> | 
+                <a href="http://www.sorokatort.ru/" target="_blank">sorokatort.ru</a>
+            </p>
+        </div>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+<script src="https://api-maps.yandex.ru/2.1/?apikey=d23d90aa-7b93-41e4-a0c5-052016810c2f&lang=ru_RU" type="text/javascript"></script>
+<script src="yandex-map.js"></script>
+
+<script>
+// Отображение имени выбранного файла
+document.getElementById('downloadContact')?.addEventListener('change', function(e) {
+    const fileName = e.target.files[0]?.name || 'Файл не выбран';
+    document.getElementById('contactFileName').textContent = fileName;
+});
+</script>
+</body>
+</html>

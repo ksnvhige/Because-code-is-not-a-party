@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Виктория Батьковна | Ведущая праздников</title>
+    
+    <link rel="stylesheet" href="main.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <!-- Кликабельный логотип с изображением -->
+        <div class="logo">
+            <a href="index.html" class="logo-link">
+                <img src="https://avatars.mds.yandex.net/i?id=66a5a7362289ed119e1fac2e7918dadc3b4c64da-10492764-images-thumbs&n=13" alt="Виктория Батьковна" class="logo-img" onerror="this.src='https://via.placeholder.com/160x130?text=Logo'">
+                <p class="logo-subtitle">ведущая праздников</p>
+            </a>
+        </div>
+        <!-- Меню навигации -->
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="events.html">Мероприятия</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="delivery.html">Доставка</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Баннер -->
+    <section class="banner">
+        <div class="content">
+            <h2>Сделаю ваш праздник незабываемым!</h2>
+            <p>Свадьбы, юбилеи, корпоративы, дни рождения — более 10 лет радую гостей</p>
+            <div class="banner-buttons">
+                <a href="#feedback" class="btn btn-primary">Забронировать дату</a>
+                <a href="#" class="btn btn-secondary">Смотреть видео</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества с иконками -->
+    <section class="advantages">
+        <div class="content">
+            <h2 class="section-title">Почему выбирают меня</h2>
+            <div class="advantages-grid">
+                <div class="advantage">
+                    <img src="https://avatars.mds.yandex.net/i?id=c174ed1add415d97d2bdaafbabc363f7a68a8798-5099371-images-thumbs&n=13" alt="Натуральные продукты" class="advantage-icon-img" onerror="this.src='https://via.placeholder.com/60x60?text=🎤'">
+                    <h3>Опыт 10+ лет</h3>
+                    <p>Более 500 проведенных мероприятий</p>
+                </div>
+                <div class="advantage">
+                    <img src="https://avatars.mds.yandex.net/i?id=903fe43490b3b833e30f794ef5841ccab2b526e2-5235375-images-thumbs&n=13" alt="Индивидуальный подход" class="advantage-icon-img" onerror="this.src='https://via.placeholder.com/60x60?text=🎭'">
+                    <h3>Индивидуальный подход</h3>
+                    <p>Учитываю все пожелания и особенности</p>
+                </div>
+                <div class="advantage">
+                    <img src="https://avatars.mds.yandex.net/i?id=c775fb1905e5849466381e8864a3d4f8934befd7-5234591-images-thumbs&n=13" alt="Профессиональное оборудование" class="advantage-icon-img" onerror="this.src='https://via.placeholder.com/60x60?text=🎵'">
+                    <h3>Свой звукорежиссер</h3>
+                    <p>Профессиональное оборудование</p>
+                </div>
+                <div class="advantage">
+                    <img src="https://avatars.mds.yandex.net/i?id=8b210353b59ed448c49252a5d2148916_sr-5221619-images-thumbs&n=13" alt="Более 50 сценариев" class="advantage-icon-img" onerror="this.src='https://via.placeholder.com/60x60?text=💝'">
+                    <h3>Более 50 сценариев</h3>
+                    <p>Для любого формата праздника</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок выбора услуги -->
+    <section class="select-service">
+        <div class="content">
+            <h2 class="section-title">Выберите формат праздника</h2>
+            <div class="select__cakes">
+                <div class="select__cake">
+                    <img src="https://avatars.mds.yandex.net/i?id=e1db01285818742e1ac9c47b7b1b2ee8_l-5251072-images-thumbs&n=13" alt="Выбрать готовый сценарий" onerror="this.src='https://via.placeholder.com/450x300?text=Готовый+сценарий'">
+                    <a href="cakes.html">ВЫБРАТЬ ГОТОВЫЙ СЦЕНАРИЙ</a>
+                </div>
+                <div class="select__cake">
+                    <img src="https://avatars.mds.yandex.net/i?id=567d4e07e2bf1760a50276c330adb801f6098adb64fd3d85-12445046-images-thumbs&n=13" alt="Заказать индивидуальный сценарий" onerror="this.src='https://via.placeholder.com/450x300?text=Индивидуальный+сценарий'">
+                    <a href="index.html#feedback">ЗАКАЗАТЬ ИНДИВИДУАЛЬНЫЙ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Табы с мероприятиями -->
+    <section class="tabs-section">
+        <div class="content">
+            <h2 class="section-title">Мероприятия, которые я провожу</h2>
+            
+            <div class="tabs-headers">
+                <button class="tab-button active" data-tab="tab1">Все мероприятия</button>
+                <button class="tab-button" data-tab="tab2">Свадьбы</button>
+                <button class="tab-button" data-tab="tab3">Корпоративы</button>
+                <button class="tab-button" data-tab="tab4">Дни рождения</button>
+                <button class="tab-button" data-tab="tab5">Юбилеи</button>
+            </div>
+            
+            <div class="tabs-content">
+                <div class="tab-panel active" id="tab1">
+                    <div class="events-grid">
+                        <div class="event-card">
+                            <img src="https://wedwed.ru/_cache/7f9f47b9d22ec63413e39a83aa380393/5661/x320_637948c6532fdedefdd208d1de809b79.webp" alt="Свадьба">
+                            <h3>Свадьба в загородном клубе</h3>
+                            <p>Торжественная регистрация, конкурсы, танцы</p>
+                            <span class="event-price">от 50 000 ₽</span>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://www.tourdom.ru/upload/iblock/23c/23c8bdb0047b5239660abdd698957200.jpeg" alt="Корпоратив">
+                            <h3>Новый год для компании</h3>
+                            <p>Интерактивы, розыгрыши, поздравления</p>
+                            <span class="event-price">от 40 000 ₽</span>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://static.tildacdn.com/tild6434-6162-4539-b338-336336393364/vipusknoj_v_moskve.png" alt="День рождения">
+                            <h3>Детский праздник</h3>
+                            <p>Анимация, игры, мыльные пузыри</p>
+                            <span class="event-price">от 25 000 ₽</span>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://avatars.mds.yandex.net/i?id=63d0e557e04f38823c0603bf1d49b446_sr-7765566-images-thumbs&n=13" alt="Юбилей">
+                            <h3>Юбилей 50 лет</h3>
+                            <p>Торжественная часть, караоке, поздравления</p>
+                            <span class="event-price">от 35 000 ₽</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-panel" id="tab2">
+                    <div class="events-grid">
+                        <div class="event-card">
+                            <img src="https://www.wedding-magazine.ru/wp-content/uploads/2022/05/d181d0b8d0bcd0bed0bdd0bed0b2d0b0201.jpg" alt="Свадьба">
+                            <h3>Свадьба в ресторане</h3>
+                            <p>Классическая программа с конкурсами</p>
+                            <span class="event-price">от 45 000 ₽</span>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://bdplanner.by/userstuff/2/inspirations/outdoor-wedding-night.jpg" alt="Свадьба">
+                            <h3>Выездная регистрация</h3>
+                            <p>Церемония на природе, фуршет</p>
+                            <span class="event-price">от 60 000 ₽</span>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://s3.twcstorage.ru/22eb0258-event4me/medialibrary/3a6/xxg2zupy0xa9g2ubouyms7i6twy3mbqb.jpg.webp" alt="Свадьба">
+                            <h3>Тематическая свадьба</h3>
+                            <p>В стиле ретро, рустик, лофт</p>
+                            <span class="event-price">от 55 000 ₽</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-panel" id="tab3">
+                    <div class="events-grid">
+                        <div class="event-card">
+                            <img src="https://assets.vogue.com/photos/58913ce37edfa70512d630df/master/w_1600%2Cc_limit/04-the-office.gif" alt="Корпоратив">
+                            <h3>Новогодний корпоратив</h3>
+                            <p>Дед Мороз, Снегурочка, подарки</p>
+                            <span class="event-price">от 50 000 ₽</span>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://media1.tenor.com/m/SOZTYqhW-pMAAAAC/bad-dancing-the-office.gif" alt="Корпоратив">
+                            <h3>8 марта</h3>
+                            <p>Поздравление женщин, конкурсы</p>
+                            <span class="event-price">от 35 000 ₽</span>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://66.media.tumblr.com/cf0ffa1a15adb2047d4d34ee4555e8bd/tumblr_inline_n5e6trvZUv1qm6acw.gif" alt="Корпоратив">
+                            <h3>День рождения компании</h3>
+                            <p>Тимбилдинг, шоу-программа</p>
+                            <span class="event-price">от 45 000 ₽</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-panel" id="tab4">
+                    <div class="events-grid">
+                        <div class="event-card">
+                            <img src="https://media1.tenor.com/m/8QP4JDPp85UAAAAC/kido.gif" alt="День рождения">
+                            <h3>Детский день рождения</h3>
+                            <p>Аниматоры, шоу мыльных пузырей</p>
+                            <span class="event-price">от 20 000 ₽</span>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://media1.tenor.com/m/h8Q6gMVSSpIAAAAd/я-несу-тортик-я-несу.gif" alt="День рождения">
+                            <h3>Взрослый день рождения</h3>
+                            <p>Караоке, конкурсы, дискотека</p>
+                            <span class="event-price">от 30 000 ₽</span>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://media1.tenor.com/m/HLcy9Rjv7w0AAAAC/clown-dancing.gif" alt="День рождения">
+                            <h3>Праздник-сюрприз</h3>
+                            <p>Организация сюрприза для именинника</p>
+                            <span class="event-price">от 25 000 ₽</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-panel" id="tab5">
+                    <div class="events-grid">
+                        <div class="event-card">
+                            <img src="https://files.cmlt.ru/getUserImage?id=29190116" alt="Юбилей">
+                            <h3>55-летний юбилей</h3>
+                            <p>Торжественная часть, караоке</p>
+                            <span class="event-price">от 35 000 ₽</span>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://unishow.ru/blog/images/21217/21217-06.jpg" alt="Юбилей">
+                            <h3>60-летний юбилей</h3>
+                            <p>Поздравления от родных, конкурсы</p>
+                            <span class="event-price">от 40 000 ₽</span>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://i.pinimg.com/originals/70/9b/ec/709bec9706efd9b24a5ab4cd0a53ca45.jpg?nii=t" alt="Юбилей">
+                            <h3>Золотая свадьба</h3>
+                            <p>Трогательная программа для супругов</p>
+                            <span class="event-price">от 30 000 ₽</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section class="about">
+        <div class="about_wrap">
+            <div class="about_text">
+                <h2>Обо мне</h2>
+                <p>Меня зовут Виктория, я профессиональная ведущая праздников с 10-летним опытом. За моими плечами более 500 мероприятий — от камерных дней рождения до масштабных свадеб на 200 человек.</p>
+                <p>Моя главная задача — создать атмосферу, в которой каждый гость чувствует себя особенным. Я не просто провожу праздник, я проживаю его вместе с вами. Индивидуальный сценарий, только живое общение и никаких шаблонов!</p>
+                
+            </div>
+            <div class="about_image">
+                <img src="https://i.okcdn.ru/i?r=CFtAm_VFBkioSGBqh1LbiQMPoF5bUykFr1QZs-9AICq14szoC8wzluYbtyq3msT97anpOpktRPO1hztMB49F4pGoGOOHb7DI5o6so5VuZuUCdzEDYwCMpFHmydoAAAAp" alt="Виктория Батьковна" onerror="this.src='https://via.placeholder.com/400x500?text=Фото+ведущего'">
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы с изображениями -->
+    <section class="reviews">
+        <div class="content">
+            <h2 class="section-title">Что говорят клиенты</h2>
+            <div class="reviews-grid">
+                <div class="review">
+                    <img src="assets/img/reviews/review-1.jpg" alt="Екатерина и Дмитрий" class="review-img" onerror="this.style.display='none'">
+                    <div class="review__text">«Виктория вела нашу свадьбу. Гости до сих пор вспоминают, как было весело! Все прошло идеально, без заминок, очень душевно. Спасибо огромное!»</div>
+                    <div class="review__author">Екатерина и Дмитрий</div>
+                    <div class="review__event">Свадьба, ресторан "Золотой"</div>
+                </div>
+                <div class="review">
+                    <img src="assets/img/reviews/review-2.jpg" alt="Ольга" class="review-img" onerror="this.style.display='none'">
+                    <div class="review__text">«Заказывали для корпоратива на Новый год. Программа супер! Все сотрудники были в восторге. Обязательно обратимся еще»</div>
+                    <div class="review__author">Ольга, HR-директор</div>
+                    <div class="review__event">Новогодний корпоратив, 50 человек</div>
+                </div>
+                <div class="review">
+                    <img src="assets/img/reviews/review-3.jpg" alt="Анна" class="review-img" onerror="this.style.display='none'">
+                    <div class="review__text">«Спасибо за день рождения сына! Дети не хотели отпускать. Виктория нашла подход к каждому ребенку. Очень рекомендую!»</div>
+                    <div class="review__author">Анна</div>
+                    <div class="review__event">День рождения, 7 лет</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section class="feedback" id="feedback">
+        <div class="content">
+            <h2 class="section-title">Забронируйте дату</h2>
+            <form action="answer.html" method="GET" class="feedback-container" id="bookingForm">
+                <div class="form__contact">
+                    <h3>Контакты</h3>
+                    <div class="contact-info">📞 <a href="tel:+79612079220" class="phone-link">+7 (961) 207-92-20</a></div>
+                    <div class="contact-info">✉️ viktoria@event-host.ru</div>
+                    <div class="contact-info">📍 Москва, ул. Тверская, 15</div>
+                    <div class="contact-info">⏰ Ежедневно 10:00 - 22:00</div>
+                    <div class="social-links">
+                        <a href="https://vk.ru/crybabybeforedeath" target="_blank" class="social-icon">📱 VK</a>
+                        <a href="https://www.instagram.com/ksanvhige?igsh=MTh3b3J1MHdiMnpnMQ%3D%3D&utm_source=qr" target="_blank" class="social-icon">📸 Instagram</a>
+                    </div>
+                </div>
+                
+                <div class="form__download">
+                    <h3>Напишите мне</h3>
+                    <input type="text" 
+                           name="name" 
+                           id="name" 
+                           placeholder="Ваше имя *" 
+                           required 
+                           minlength="2" 
+                           pattern="[A-Za-zА-Яа-яЁё]{2,}"
+                           title="Имя должно содержать минимум 2 буквы">
+                    
+                    <input type="tel" 
+                           name="tel-number" 
+                           id="tel-number" 
+                           placeholder="Телефон * (11 цифр)" 
+                           required 
+                           pattern="[0-9]{11}" 
+                           maxlength="11"
+                           title="Введите 11 цифр телефона (например: 89612079220)">
+                    
+                    <input type="email" 
+                           name="email" 
+                           id="email" 
+                           placeholder="Email">
+                    
+                    <textarea name="message" 
+                              id="message" 
+                              placeholder="Дата и формат мероприятия, пожелания"></textarea>
+                    
+                    <!-- Поле для загрузки файла -->
+                    <div class="file-upload-wrapper">
+                        <p>📸 Есть фото примера?</p>
+                        <label for="download" class="file-upload-label">ЗАГРУЗИТЬ ФАЙЛ</label>
+                        <input type="file" 
+                               id="download" 
+                               name="download" 
+                               accept=".png, .jpg, .jpeg">
+                        <span class="file-name" id="fileName">Файл не выбран</span>
+                    </div>
+                </div>
+                
+                <div class="form__submit">
+                    <!-- Чекбокс согласия -->
+                    <div class="checkbox-wrapper">
+                        <input type="checkbox" 
+                               name="personal" 
+                               id="personal" 
+                               required>
+                        <label for="personal">
+                            Я СОГЛАСЕН НА ОБРАБОТКУ ПЕРСОНАЛЬНЫХ ДАННЫХ *
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">ПООБЩАТЬСЯ</button>
+                    <p class="form-note">* Поля обязательны для заполнения</p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Карта -->
+    <section class="map interactive-map">
+        <div class="content">
+            <h2 class="section-title">Как меня найти</h2>
+            <div id="yandexMap" style="width:100%; height:500px;"></div>
+            <div class="map-info">
+                <p><strong>📍 Офис:</strong> г. Москва, ул. Тверская, д. 15, офис 305</p>
+                <p><strong>🚇 Метро:</strong> Пушкинская, Тверская, Чеховская</p>
+                <p><strong>⏰ Часы работы офиса:</strong> Пн-Пт 11:00 - 20:00</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Подвал -->
+<footer>
+    <div class="content">
+        <div class="footer__main">
+            <div class="footer__info">
+                <h4>🎤 Виктория Батьковна</h4>
+                <p>Ведущая праздников и мероприятий</p>
+                <p>ИНН 1234567890</p>
+                <p>© 2025 Все права защищены</p>
+            </div>
+            <div class="footer__social">
+                <h4>Мы в социальных сетях</h4>
+                <div class="social-icons">
+                    <a href="https://vk.ru/crybabybeforedeath" target="_blank" class="social-icon">
+                        <img src="assets/img/icons/icon-5.png" alt="ВКонтакте" width="30" height="30" onerror="this.src='https://via.placeholder.com/30?text=VK'">
+                    </a>
+                    <a href="https://www.instagram.com/ksanvhige?igsh=MTh3b3J1MHdiMnpnMQ%3D%3D&utm_source=qr" target="_blank" class="social-icon">
+                        <img src="assets/img/icons/icon-6.png" alt="Instagram" width="30" height="30" onerror="this.src='https://via.placeholder.com/30?text=IG'">
+                    </a>
+                    <a href="http://youtube.com" target="_blank" class="social-icon">
+                        <img src="assets/img/icons/youtube-icon.png" alt="YouTube" width="30" height="30" onerror="this.src='https://via.placeholder.com/30?text=YT'">
+                    </a>
+                    <a href="http://whatsapp.com" target="_blank" class="social-icon">
+                        <img src="assets/img/icons/whatsapp-icon.png" alt="WhatsApp" width="30" height="30" onerror="this.src='https://via.placeholder.com/30?text=WA'">
+                    </a>
+                </div>
+            </div>
+            <div class="footer__menu">
+                <h4>Навигация</h4>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="events.html">Мероприятия</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="delivery.html">Доставка</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <div class="footer__add">
+            <p>Полезные ресурсы:</p>
+            <a href="https://pixabay.com/ru/" target="_blank">https://pixabay.com/ru/</a> | 
+            <a href="https://master-chocolate.ru/" target="_blank">https://master-chocolate.ru/</a> | 
+            <a href="http://www.sorokatort.ru/" target="_blank">http://www.sorokatort.ru/</a>
+        </div>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+<script src="https://api-maps.yandex.ru/2.1/?apikey=d23d90aa-7b93-41e4-a0c5-052016810c2f&lang=ru_RU" type="text/javascript"></script>
+<script src="yandex-map.js"></script>
+
+<script>
+
+document.getElementById('download')?.addEventListener('change', function(e) {
+    const fileName = e.target.files[0]?.name || 'Файл не выбран';
+    document.getElementById('fileName').textContent = fileName;
+});
+</script>
+</body>
+</html>
